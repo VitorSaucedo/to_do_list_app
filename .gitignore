@@ -1,0 +1,60 @@
+# --- Compilados e Build (Maven) ---
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# --- IDEs e Editores ---
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# --- Logs e Arquivos Temporários ---
+*.log
+*.log.gz
+logs/
+temp/
+tmp/
+
+# --- Sistema Operacional ---
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Spring Boot ---
+# Arquivos de dump em caso de crash da JVM
+hs_err_pid*
+
+# --- Segurança e Configuração Local ---
+# Ignorar arquivos de variáveis de ambiente locais
+.env
+
+
+# Ignorar configurações locais específicas que não devem ir para prod
+application-local.properties
+application-secret.properties

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar Conta - ToDo List</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container" style="text-align: center;">
+    <header>
+        <h1>Crie sua conta</h1>
+        <p>Comece a organizar suas tarefas hoje</p>
+    </header>
+
+    <div class="input-group">
+        <input type="text" id="regUser" placeholder="Escolha um usuário" autocomplete="off">
+        <input type="password" id="regPass" placeholder="Escolha uma senha">
+        <button onclick="register()">Registrar</button>
+    </div>
+
+    <p style="margin-top: 15px; font-size: 0.9rem;">
+        Já tem uma conta? <a href="login.html" style="color: var(--primary-color); font-weight: bold;">Faça Login</a>
+    </p>
+</div>
+
+<script src="register.js"></script>
+</body>
+</html>
